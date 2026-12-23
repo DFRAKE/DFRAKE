@@ -1,12 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="김승진 배너">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="김승진 배너">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#1f2a1a"/>
-      <stop offset="1" stop-color="#3f7a2a"/>
+      <stop offset="0" stop-color="#141c12"/>
+      <stop offset="1" stop-color="#24421b"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="200" fill="url(#bg)"/>
-  <circle cx="700" cy="40" r="90" fill="#6DB33F" opacity=".35"/>
-  <text x="40" y="95" fill="#ffffff" font-size="44" font-weight="bold" font-family="sans-serif">김승진 · Seungjin Kim</text>
-  <text x="40" y="140" fill="#cfe8bf" font-size="22" font-family="sans-serif">Spring Boot · MSA · AWS — 매일 배우고 기록합니다</text>
+  <rect width="800" height="220" rx="12" fill="url(#bg)"/>
+  <g fill="none" stroke="#6DB33F" stroke-width="1.5" opacity=".55">
+    <path d="M560 110H622M622 110L690 54M622 110H690M622 110L690 166M690 54H752M690 110H752M690 166H752"/>
+  </g>
+  <g fill="#1b2b16" stroke="#8fcf63" stroke-width="2">
+    <circle cx="560" cy="110" r="6"/>
+    <circle cx="690" cy="54" r="9"/>
+    <circle cx="690" cy="110" r="9"/>
+    <circle cx="690" cy="166" r="9"/>
+    <rect x="745" y="47" width="14" height="14" rx="3"/>
+    <rect x="745" y="103" width="14" height="14" rx="3"/>
+    <rect x="745" y="159" width="14" height="14" rx="3"/>
+  </g>
+  <circle cx="622" cy="110" r="14" fill="#6DB33F"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+    <text x="44" y="106" fill="#ffffff" font-size="46" font-weight="700">김승진</text>
+    <text x="196" y="106" fill="#a9c79a" font-size="24">Seungjin Kim</text>
+    <text x="44" y="150" fill="#dcebd3" font-size="20">Spring Boot · MSA · AWS — 매일 배우고 기록합니다</text>
+  </g>
 </svg>
