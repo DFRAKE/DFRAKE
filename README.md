@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="400" alt="김승진 Seungjin Kim"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/hero-light.svg" width="400" alt="김승진 Seungjin Kim"></picture>
 
 Spring Boot 기반 MSA와 클라우드 인프라를 공부하는 백엔드 개발자 지망생입니다.<br>
 순천향대학교 정보통신공학과 4학년이고, LG CNS AM Inspire Camp 6기에 참여하고 있습니다.
@@ -8,10 +8,10 @@ Spring Boot 기반 MSA와 클라우드 인프라를 공부하는 백엔드 개�
 ### 프로젝트
 
 <p>
-  <a href="https://github.com/LGCNS-AM06-Final-TEAM4/backend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yorijori-dark.svg"><img src="assets/yorijori-light.svg" width="400" alt="요리조리: 상황과 취향에 맞는 요리·간식·음료 조합을 추천하는 커머스 MSA. 역할: 클라우드·인프라, Gateway·Eureka·Config Server"></picture></a>
-  <a href="https://github.com/DFRAKE/llm-hallucination-KICSP2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hallucination-dark.svg"><img src="assets/hallucination-light.svg" width="400" alt="LLM Hallucination: 허위 전제 질문에 GPT-4o가 속는지 600개 응답으로 측정하고 교차검증. 역할: 실험 설계·라벨링·교차검증"></picture></a>
-  <a href="https://github.com/jnnxeo/MINI_PROJECT_1_Local_Culture_Tour_Guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tourguide-dark.svg"><img src="assets/tourguide-light.svg" width="400" alt="Local Culture Tour Guide: 서울 문화행사 시간에 맞춰 하루 일정을 추천하는 웹. 역할: JWT 인증, 음식점 961곳 수집·전처리"></picture></a>
-  <a href="https://github.com/jinyoung0412/AI-Travel-Planner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/travel-dark.svg"><img src="assets/travel-light.svg" width="400" alt="AI Travel Planner: 천안·아산에서 취향에 맞는 장소와 코스를 추천하는 앱. 역할: 크롤링·전처리"></picture></a>
+  <a href="https://github.com/LGCNS-AM06-Final-TEAM4/backend"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/yorijori-dark.svg"><img src="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/yorijori-light.svg" width="400" alt="요리조리: 상황과 취향에 맞는 요리·간식·음료 조합을 추천하는 커머스 MSA. 역할: 클라우드·인프라, Gateway·Eureka·Config Server"></picture></a>
+  <a href="https://github.com/DFRAKE/llm-hallucination-KICSP2026"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/hallucination-dark.svg"><img src="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/hallucination-light.svg" width="400" alt="LLM Hallucination: 허위 전제 질문에 GPT-4o가 속는지 600개 응답으로 측정하고 교차검증. 역할: 실험 설계·라벨링·교차검증"></picture></a>
+  <a href="https://github.com/jnnxeo/MINI_PROJECT_1_Local_Culture_Tour_Guide"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/tourguide-dark.svg"><img src="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/tourguide-light.svg" width="400" alt="Local Culture Tour Guide: 서울 문화행사 시간에 맞춰 하루 일정을 추천하는 웹. 역할: JWT 인증, 음식점 961곳 수집·전처리"></picture></a>
+  <a href="https://github.com/jinyoung0412/AI-Travel-Planner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/travel-dark.svg"><img src="https://raw.githubusercontent.com/DFRAKE/DFRAKE/main/assets/travel-light.svg" width="400" alt="AI Travel Planner: 천안·아산에서 취향에 맞는 장소와 코스를 추천하는 앱. 역할: 크롤링·전처리"></picture></a>
 </p>
 
 ### 기술
