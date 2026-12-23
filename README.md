@@ -42,6 +42,7 @@
 <summary><b>최신 TIL (자동)</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
+최신 글은 [Velog](https://velog.io/@dfrake)에서 볼 수 있습니다.
 <!-- BLOG-POST-LIST:END -->
 
 </details>
