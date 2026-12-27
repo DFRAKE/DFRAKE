@@ -46,7 +46,11 @@ Spring Boot 기반 MSA와 클라우드 인프라를 공부하고, 매일 배운 
 - [LG CNS AM 6기 해커톤 후기: CARDOC](https://velog.io/@dfrake/LG-CNS-AM-6%EA%B8%B0-%ED%95%B4%EC%BB%A4%ED%86%A4-%ED%9B%84%EA%B8%B0-CARDOC)
 
 <!-- BLOG-POST-LIST:START -->
-최신 글은 [Velog](https://velog.io/@dfrake)에서 볼 수 있습니다.
+- [[LG CNS 6기] 최종 프로젝트 29일차 TIL / [클라우드] - AWS 보안 서비스와 배포 전 점검](https://velog.io/@dfrake/LG-CNS-6%EA%B8%B0-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-29%EC%9D%BC%EC%B0%A8-TIL-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-AWS-%EB%B3%B4%EC%95%88-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%99%80-%EB%B0%B0%ED%8F%AC-%EC%A0%84-%EC%A0%90%EA%B2%80)
+- [[LG CNS 6기] 최종 프로젝트 28일차 TIL / [클라우드] - 첫 이미지 배포와 AWS 실행 환경 준비](https://velog.io/@dfrake/LG-CNS-6%EA%B8%B0-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-28%EC%9D%BC%EC%B0%A8-TIL-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%B2%AB-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B0%B0%ED%8F%AC%EC%99%80-AWS-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EC%A4%80%EB%B9%84)
+- [[LG CNS 6기] 최종 프로젝트 27일차 TIL / [클라우드] - 기초 인프라와 Gateway 인증](https://velog.io/@dfrake/LG-CNS-6%EA%B8%B0-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-27%EC%9D%BC%EC%B0%A8-TIL-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EA%B8%B0%EC%B4%88-%EC%9D%B8%ED%94%84%EB%9D%BC%EC%99%80-Gateway-%EC%9D%B8%EC%A6%9D)
+- [아이폰 알람, 버그를 발견하다?](https://velog.io/@dfrake/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%95%8C%EB%9E%8C-%EB%B2%84%EA%B7%B8)
+- [[LG CNS 6기] 최종 프로젝트 26일차 TIL / [멘토링 4회차] - 문서 기준 맞추기와 로컬 환경 정리](https://velog.io/@dfrake/LG-CNS-6%EA%B8%B0-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-26%EC%9D%BC%EC%B0%A8-TIL-%EB%A9%98%ED%86%A0%EB%A7%81-4%ED%9A%8C%EC%B0%A8-%EB%AC%B8%EC%84%9C-%EA%B8%B0%EC%A4%80-%EB%A7%9E%EC%B6%94%EA%B8%B0%EC%99%80-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD-%EC%A0%95%EB%A6%AC)
 <!-- BLOG-POST-LIST:END -->
 
 시리즈: [LG CNS AM 6기 TIL](https://velog.io/@dfrake/series/LG-CNS-AM-6%EA%B8%B0-TIL)
